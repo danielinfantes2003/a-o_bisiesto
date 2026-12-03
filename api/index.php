@@ -3,10 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Portafolio Profesional de Luis Daniel Laiza Infantes - Estudiante de Ingeniería de Sistemas e Informática">
-    <meta name="author" content="Luis Daniel Laiza Infantes">
-
-    <title>Luis Daniel Laiza Infantes | Portafolio Profesional</title>
+    <meta name="description" content="Listado completo de años bisiestos desde el año 2000 hasta el 2100">
+    <title>Años Bisiestos (2000 – 2100)</title>
 
     <!-- Bootstrap core CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -23,6 +21,9 @@
       }
       html {
         scroll-behavior: smooth;
+      }
+      [id] {
+        scroll-margin-top: 64px;
       }
       body {
         font-family: 'Roboto', sans-serif;
@@ -115,7 +116,7 @@
         margin-bottom: 0.6rem;
       }
       .hero-portada p.lead {
-        font-size: 1.1rem;
+        font-size: 1.05rem;
         color: #e5e7eb;
         font-weight: 400;
         margin-bottom: 0;
@@ -144,20 +145,9 @@
       .card-title-custom {
         font-family: 'Merriweather', serif;
         font-weight: 700;
-        font-size: 1.12rem;
+        font-size: 1.25rem;
         line-height: 1.35;
-        margin-bottom: 8px;
-      }
-      .card-meta {
-        font-size: 0.78rem;
-        color: #6b7280;
-        font-weight: 500;
-        margin-bottom: 10px;
-      }
-      .card-text-custom {
-        font-size: 0.92rem;
-        color: #374151;
-        line-height: 1.5;
+        margin-bottom: 6px;
       }
       .section-divider {
         border-left: 4px solid var(--brand-blue);
@@ -167,18 +157,40 @@
         text-transform: uppercase;
         color: #111827;
         margin: 2rem 0 1rem 0;
-        padding-top: 10px;
+        padding-top: 4px;
       }
-      .badge-skill {
-        background-color: #e9ecef;
-        color: #495057;
-        font-weight: 600;
-        font-size: 0.8rem;
-        padding: 6px 10px;
+      .year-pill {
+        background-color: #ffffff;
+        border: 1px solid var(--brand-border);
+        border-top: 3px solid var(--brand-blue);
         border-radius: 4px;
-        margin-right: 5px;
-        margin-bottom: 6px;
-        display: inline-block;
+        padding: 14px 10px;
+        text-align: center;
+        font-family: 'Merriweather', serif;
+        font-weight: 900;
+        font-size: 1.25rem;
+        color: #111827;
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      .year-pill:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+      }
+      .year-pill small {
+        display: block;
+        font-family: 'Roboto', sans-serif;
+        font-weight: 700;
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        color: var(--brand-blue);
+        margin-top: 4px;
+      }
+      .year-pill.non-leap {
+        border-top-color: #dc3545;
+        background-color: #fff8f8;
+      }
+      .year-pill.non-leap small {
+        color: #dc3545;
       }
       .site-footer {
         background-color: var(--brand-dark);
@@ -192,15 +204,15 @@
   </head>
 
   <body>
-    <!-- Barra superior institucional -->
+    <!-- Barra superior -->
     <div class="top-utility-bar">
       <div class="container d-flex justify-content-between align-items-center">
         <div>
-          <span class="status-badge mr-2">DISPONIBLE</span>
-          <span>Nuevo Chimbote, Áncash &bull; Estudiante de Ingeniería de Sistemas e Informática</span>
+          <span class="status-badge mr-2">CALENDARIO GREGORIANO</span>
+          <span>Rango analizado: Año 2000 al 2100</span>
         </div>
         <div class="d-none d-md-block">
-          <span>chitorror@gmail.com</span>
+          <span>Total: 25 años bisiestos</span>
         </div>
       </div>
     </div>
@@ -210,13 +222,11 @@
       <div class="container">
         <div class="row align-items-center">
           <div class="col-md-8 text-center text-md-left">
-            <a class="brand-logo" href="#inicio">Luis Daniel Laiza Infantes</a>
-            <div class="brand-subtitle">Ingeniería de Sistemas e Informática &mdash; Desarrollo Web, Móvil y Datos</div>
+            <a class="brand-logo" href="#inicio">Años Bisiestos 2000 – 2100</a>
+            <div class="brand-subtitle">Cálculo exacto según las reglas del Calendario Gregoriano</div>
           </div>
           <div class="col-md-4 text-center text-md-right mt-2 mt-md-0">
-            <a href="https://wa.me/51938634821?text=Hola%20Daniel,%20visité%20tu%20portafolio%20web%20y%20me%20gustaría%20contactarte" target="_blank" class="btn btn-success font-weight-bold btn-sm px-3 py-2 shadow-sm">
-              💬 WhatsApp: 938 634 821
-            </a>
+            <span class="badge badge-primary px-3 py-2" style="font-size: 0.85rem;">366 días (29 de febrero)</span>
           </div>
         </div>
       </div>
@@ -225,136 +235,108 @@
     <!-- Menú de Navegación -->
     <nav class="navbar navbar-expand-lg nav-custom p-0">
       <div class="container">
-        <button class="navbar-toggler text-white py-2" type="button" data-toggle="collapse" data-target="#navbarSecciones">
+        <button class="navbar-toggler text-white py-2" type="button" data-toggle="collapse" data-target="#navbarSecciones" aria-controls="navbarSecciones" aria-expanded="false" aria-label="Alternar navegación">
           &#9776; Menú
         </button>
         <div class="collapse navbar-collapse" id="navbarSecciones">
           <ul class="navbar-nav mr-auto">
-            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
-            <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
-            <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos &amp; CRM</a></li>
-            <li class="nav-item"><a class="nav-link" href="#certificaciones">Certificaciones</a></li>
-            <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#inicio">Resumen</a></li>
+            <li class="nav-item"><a class="nav-link" href="#listado">Listado 2000 – 2100</a></li>
+            <li class="nav-item"><a class="nav-link" href="#regla">Regla y Caso 2100</a></li>
           </ul>
         </div>
       </div>
     </nav>
 
     <main class="container" id="inicio">
-      <!-- Sección Presentación (Hero) -->
+      <!-- Presentación -->
       <section class="hero-portada">
-        <span class="hero-kicker">Perfil Profesional</span>
-        <h1>Hola, soy Luis Daniel Laiza Infantes</h1>
-        <p class="lead">Estudiante de Ingeniería de Sistemas e Informática con enfoque en desarrollo de software (web y móvil), análisis de datos y optimización de procesos organizacionales. Con experiencia en soluciones tecnológicas de alto impacto.</p>
+        <span class="hero-kicker">Cálculo Cronológico</span>
+        <h1>Años Bisiestos del 2000 al 2100</h1>
+        <p class="lead">Entre los años 2000 y 2100 existen exactamente <strong>25 años bisiestos</strong>. Cada uno cuenta con 366 días al incluir el 29 de febrero. El año <strong>2100</strong> no es bisiesto por ser múltiplo de 100 y no de 400.</p>
       </section>
 
-      <!-- EXPERIENCIA PROFESIONAL -->
-      <div class="section-divider" id="experiencia">Experiencia Profesional</div>
-      <div class="row mb-4">
-        <div class="col-md-12">
+      <!-- LISTADO DE AÑOS BISIESTOS -->
+      <div class="section-divider" id="listado">Listado Completo de Años Bisiestos (2000 – 2100)</div>
+      <div class="row" id="grid-bisiestos">
+        <!-- Se genera dinámicamente con JavaScript -->
+      </div>
+
+      <!-- REGLA DEL CALENDARIO GREGORIANO -->
+      <div class="section-divider" id="regla">Regla de Cálculo y Excepción Secular</div>
+      <div class="row">
+        <div class="col-md-6 mb-4">
           <article class="card info-card p-4">
-            <span class="section-tag">Universidad Nacional del Santa &bull; UDEMSI</span>
-            <h3 class="card-title-custom">Practicante Preprofesional de Desarrollo de Software</h3>
-            <div class="card-meta">Enero 2026 &ndash; Abril 2026</div>
-            <ul class="card-text-custom mb-0 pl-3">
-              <li>Análisis, diseño, desarrollo e implementación de una solución web para la gestión integral de procesos del Centro Preuniversitario (CEPUNS).</li>
-              <li>Participación activa en todo el ciclo de vida del software, desde el levantamiento de requerimientos técnicos hasta el despliegue del sistema web.</li>
-              <li>Modelado de bases de datos y estructuración de flujos de trabajo operativos para optimizar la gestión de información preuniversitaria.</li>
+            <span class="section-tag">Condición Matemática</span>
+            <h3 class="card-title-custom">¿Cuándo un año es bisiesto?</h3>
+            <ul class="mb-0 pl-3" style="font-size: 0.92rem; color: #374151; line-height: 1.6;">
+              <li>Debe ser <strong>divisible entre 4</strong> (ej. 2004, 2024, 2028).</li>
+              <li>Si es divisible entre 100 (fin de siglo), <strong>no es bisiesto</strong>, a menos que también sea <strong>divisible entre 400</strong>.</li>
             </ul>
           </article>
         </div>
-      </div>
-
-      <!-- PROYECTOS Y SISTEMAS -->
-      <div class="section-divider" id="proyectos">Proyectos Técnicos &amp; Desarrollo</div>
-      <div class="row">
         <div class="col-md-6 mb-4">
-          <article class="card info-card">
-            <div class="card-body d-flex flex-column">
-              <span class="section-tag">UI/UX &amp; Bases de Datos</span>
-              <h3 class="card-title-custom">Proyecto de Desarrollo / CRM de Gestión</h3>
-              <div class="card-meta">Setiembre 2025 &ndash; Diciembre 2025</div>
-              <p class="card-text-custom mb-2"><strong>Análisis y Diseño:</strong> Requerimientos e interfaces orientadas a la experiencia de usuario (UX/UI) utilizando Figma[cite: 10].</p>
-              <p class="card-text-custom mb-2"><strong>Base de Datos:</strong> Modelado y optimización mediante SQL para la gestión eficiente de la información[cite: 10].</p>
-              <p class="card-text-custom mb-0"><strong>Automatización:</strong> Implementación de lógica de negocio y automatización de procesos operativos[cite: 10].</p>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-6 mb-4">
-          <article class="card info-card">
-            <div class="card-body d-flex flex-column">
-              <span class="section-tag">Análisis &amp; Datos</span>
-              <h3 class="card-title-custom">Soluciones Tecnológicas &amp; Optimización</h3>
-              <div class="card-meta">Enfoque Analítico y Organizacional</div>
-              <p class="card-text-custom mb-2">Capacidad analítica aplicada a la resolución de problemas técnicos complejos, modelado de procesos organizacionales e implementación de herramientas eficientes alineadas a objetivos institucionales.</p>
-              <p class="card-text-custom mb-0">Enfoque riguroso en calidad de software, metodologías ágiles y adaptabilidad a entornos dinámicos de trabajo.</p>
-            </div>
+          <article class="card info-card p-4">
+            <span class="section-tag">Comparación de Siglos</span>
+            <h3 class="card-title-custom">¿Por qué 2000 sí y 2100 no?</h3>
+            <p class="mb-0" style="font-size: 0.92rem; color: #374151; line-height: 1.6;">
+              <strong>2000</strong> es divisible entre 400 ($2000 \div 400 = 5$), por lo que fue bisiesto. En cambio, <strong>2100</strong> es divisible entre 100 pero no entre 400 ($2100 \div 400 = 5.25$), por lo que tendrá 365 días.
+            </p>
           </article>
         </div>
       </div>
+    </main>
 
-      <!-- CERTIFICACIONES Y CAPACITACIONES -->
-      <div class="section-divider" id="certificaciones">Certificaciones &amp; Capacitaciones Oficiales</div>
-      <div class="row">
-        <div class="col-md-4 mb-4">
-          <article class="card info-card h-100">
-            <div class="card-body">
-              <span class="section-tag">Universidad Nacional de Ingeniería (UNI)</span>
-              <h5 class="card-title-custom" style="font-size: 1rem;">ERP Odoo - Funcional y Técnico</h5>
-              <p class="card-meta">Nota final: 19 (Oti-UNI)</p>
-              <p class="card-text-custom mb-0" style="font-size: 0.88rem;">Gestión funcional, creación de bases de datos, módulos de ventas, compras, inventario y desarrollo de entornos locales[cite: 14, 15].</p>
-            </div>
-          </article>
+    <!-- Pie de Página -->
+    <footer class="site-footer">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-left">
+        <div>
+          <strong class="text-white">Tabla de Años Bisiestos (2000 – 2100)</strong> &bull; Calendario Gregoriano
         </div>
-        <div class="col-md-4 mb-4">
-          <article class="card info-card h-100">
-            <div class="card-body">
-              <span class="section-tag">UNI &bull; OTI</span>
-              <h5 class="card-title-custom" style="font-size: 1rem;">Power BI Básico e Intermedio</h5>
-              <p class="card-meta">Notas: 20 y 20 (UNI)</p>
-              <p class="card-text-custom mb-0" style="font-size: 0.88rem;">Visualización de datos, transformación avanzada con Power Query, modelado dimensional (Estrella/Copo de nieve) y medidas DAX[cite: 20, 21, 22, 23].</p>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-4 mb-4">
-          <article class="card info-card h-100">
-            <div class="card-body">
-              <span class="section-tag">UNI &bull; OTI</span>
-              <h5 class="card-title-custom" style="font-size: 1rem;">Machine Learning con Python</h5>
-              <p class="card-meta">Nota final: 16 (UNI)</p>
-              <p class="card-text-custom mb-0" style="font-size: 0.88rem;">Algoritmos supervisados y no supervisados, NumPy, Pandas, Matplotlib, regresión lineal, logística y árboles de decisión[cite: 18, 19].</p>
-            </div>
-          </article>
+        <div class="mt-2 mt-md-0">
+          Generado dinámicamente con JavaScript
         </div>
       </div>
+    </footer>
 
-      <div class="row">
-        <div class="col-md-4 mb-4">
-          <article class="card info-card h-100">
-            <div class="card-body">
-              <span class="section-tag">UNI &bull; OTI</span>
-              <h5 class="card-title-custom" style="font-size: 1rem;">Fundamentos de Diseño UX/UI con Figma</h5>
-              <p class="card-meta">Nota final: 20 (UNI)</p>
-              <p class="card-text-custom mb-0" style="font-size: 0.88rem;">Diseño web y móvil responsivo, componentes, Auto Layout, jerarquía visual y prototipado interactivo avanzado[cite: 16, 17].</p>
+    <!-- Script para calcular y renderizar los años bisiestos -->
+    <script>
+      function esBisiesto(anio) {
+        return (anio % 4 === 0 && anio % 100 !== 0) || (anio % 400 === 0);
+      }
+
+      const contenedor = document.getElementById('grid-bisiestos');
+      let contador = 0;
+
+      for (let anio = 2000; anio <= 2100; anio++) {
+        if (esBisiesto(anio)) {
+          contador++;
+          const col = document.createElement('div');
+          col.className = 'col-6 col-sm-4 col-md-3 col-lg-2 mb-3';
+          col.innerHTML = `
+            <div class="year-pill">
+              ${anio}
+              <small>#${contador} &bull; Bisiesto</small>
             </div>
-          </article>
+          `;
+          contenedor.appendChild(col);
+        }
+      }
+
+      // Tarjeta informativa para el año límite 2100
+      const col2100 = document.createElement('div');
+      col2100.className = 'col-6 col-sm-4 col-md-3 col-lg-2 mb-3';
+      col2100.innerHTML = `
+        <div class="year-pill non-leap" title="2100 es divisible por 100 pero no por 400">
+          2100
+          <small>No bisiesto</small>
         </div>
-        <div class="col-md-4 mb-4">
-          <article class="card info-card h-100">
-            <div class="card-body">
-              <span class="section-tag">SCRUMstudy</span>
-              <h5 class="card-title-custom" style="font-size: 1rem;">Scrum Fundamentals Certified (SFC)</h5>
-              <p class="card-meta">Emitido: Diciembre 2025</p>
-              <p class="card-text-custom mb-0" style="font-size: 0.88rem;">Certificación oficial en principios, prácticas y gestión ágil de proyectos bajo el marco de trabajo Scrum[cite: 25].</p>
-            </div>
-          </article>
-        </div>
-        <div class="col-md-4 mb-4">
-          <article class="card info-card h-100">
-            <div class="card-body">
-              <span class="section-tag">Cisco Networking Academy</span>
-              <h5 class="card-title-custom" style="font-size: 1rem;">Conceptos y Fundamentos de Redes</h5>
-              <p class="card-meta">Emitido: Agosto 2025</p>
-              <p class="card-text-custom mb-0" style="font-size: 0.88rem;">Fundamentos teóricos y prácticos de arquitectura de redes, conectividad y protocolos de comunicación[cite: 24].</p>
-            </div>
-          </
+      `;
+      contenedor.appendChild(col2100);
+    </script>
+
+    <!-- Bootstrap JS y jQuery -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
